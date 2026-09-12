@@ -53,6 +53,8 @@
 
 **Infra** &nbsp; Docker · GitHub Actions · AWS EC2 / RDS
 
+**External API** &nbsp; 토스페이먼츠 · 카카오·네이버·구글 OAuth2 · Solapi SMS · Gmail SMTP
+
 ## 담당
 
 세 명이 도메인을 나눠 맡고, 경계가 닿는 화면은 함께 만들었습니다.
