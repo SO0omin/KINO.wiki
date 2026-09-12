@@ -100,7 +100,8 @@ Authorization: Bearer {token}
 
 ### 좌석 선점 요청
 
-예매 주체는 서버가 토큰에서 확정합니다. 요청 본문에 회원 식별자를 담지 않습니다.
+> [!NOTE]
+> 예매 주체는 서버가 토큰에서 확정합니다. 요청 본문에 회원 식별자를 담지 않습니다.
 
 ```json
 {
@@ -167,7 +168,9 @@ Authorization: Bearer {token}
 }
 ```
 
-`amount`가 서버가 계산한 금액과 다르면 승인하지 않고 거부합니다. 이미 승인된 주문을 다시 요청하면 기존 결과를 그대로 돌려줍니다.
+> [!IMPORTANT]
+> `amount`가 서버가 계산한 금액과 다르면 승인하지 않고 거부합니다.
+> 이미 승인된 주문을 다시 요청하면 기존 결과를 그대로 돌려줍니다.
 
 ## 마이페이지
 
@@ -234,3 +237,11 @@ Authorization: Bearer {token}
 | `400` | `{ "error": "BUSINESS_ERROR", "message": "이미 선택된 좌석입니다." }` |
 | `400` | `{ "error": "INVALID_INPUT", "message": "..." }` |
 | `401` | 인증 실패 또는 토큰 만료 |
+
+---
+
+<div align="center">
+
+[![Implementation](https://img.shields.io/badge/IMPLEMENTATION-1A1A1A?style=for-the-badge)](핵심-구현) [![Setup](https://img.shields.io/badge/SETUP-1A1A1A?style=for-the-badge)](로컬-개발-환경)
+
+</div>

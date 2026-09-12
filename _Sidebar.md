@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="logo.png" width="52" alt="KINO">
+
+</div>
+
 **시작하기**
 
 - [홈](Home)
@@ -15,3 +21,7 @@
 - [API](API)
 - [트러블슈팅](트러블슈팅)
 - [배포](배포)
+
+---
+
+[저장소 바로가기](https://github.com/SO0omin/KINO)
